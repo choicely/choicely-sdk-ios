@@ -48,68 +48,68 @@ let package = Package(
         ),
         .binaryTarget(
             name: "ChoicelyCore",
-            url: "https://github.com/choicely/choicely-sdk-ios/releases/download/2.3.0/ChoicelyCore.xcframework.zip",
-            checksum: "c9d38d2e380e988e4de7ca9c1ec2367e0958191b4766553ac698f1d32fd6b164"
+            url: "https://github.com/choicely/choicely-sdk-ios/releases/download/2.4.0/ChoicelyCore.xcframework.zip",
+            checksum: "ce5117c8cc5a97b80abb6b921bf6d19c883db1d9fa406d81faf48cbf21022cb5"
         ),
         .binaryTarget(
             name: "ChoicelyMap",
-            url: "https://github.com/choicely/choicely-sdk-ios/releases/download/2.3.0/ChoicelyMap.xcframework.zip",
-            checksum: "d64ac84df07ed7d08d79b95f3ab420f8d023ffc2d10c1a4e240a06aa3656dbe9"
+            url: "https://github.com/choicely/choicely-sdk-ios/releases/download/2.4.0/ChoicelyMap.xcframework.zip",
+            checksum: "0254aa463c5f82d40d53bed25de6fe128fe9b5ed7a747ab1c98fe6e50930e570"
         ),
         .binaryTarget(
             name: "ChoicelyFirebase",
-            url: "https://github.com/choicely/choicely-sdk-ios/releases/download/2.3.0/ChoicelyFirebase.xcframework.zip",
-            checksum: "49e65f6a792e1b29685363ee8b2e8acf4922fa48355ffa11e7f18c0d87ffd66e"
+            url: "https://github.com/choicely/choicely-sdk-ios/releases/download/2.4.0/ChoicelyFirebase.xcframework.zip",
+            checksum: "071e610d3e0f1793527aabba8b577465bb377f3931f68daa84ec7b634200c30b"
         ),
         .binaryTarget(
             name: "ChoicelyShop",
-            url: "https://github.com/choicely/choicely-sdk-ios/releases/download/2.3.0/ChoicelyShop.xcframework.zip",
-            checksum: "5c1a49d57bb679a0886b610dbf3aa6854069c6c06599cac080e7e9d0db58d5f8"
+            url: "https://github.com/choicely/choicely-sdk-ios/releases/download/2.4.0/ChoicelyShop.xcframework.zip",
+            checksum: "58128d9b00c6df82bf873317d9f1facc8a939092e321ad012f962b20ded68397"
         ),
         .binaryTarget(
             name: "ChoicelyAd",
-            url: "https://github.com/choicely/choicely-sdk-ios/releases/download/2.3.0/ChoicelyAd.xcframework.zip",
-            checksum: "bc8a26b0aae543f7b19ad62bef833f1039978b0edefbce220a725fa41c60790f"
+            url: "https://github.com/choicely/choicely-sdk-ios/releases/download/2.4.0/ChoicelyAd.xcframework.zip",
+            checksum: "564e35e735336f43402416d02eb872f546c943e7c536bc3356813e9c67a7e37e"
         ),
         .binaryTarget(
             name: "ChoicelyReactNativeEngine",
-            url: "https://github.com/choicely/choicely-sdk-ios/releases/download/2.3.0/ChoicelyReactNativeEngine.xcframework.zip",
-            checksum: "28ff67b646c8924e6d55cad694687e483c6f23d8d40e7f9fb1af80d7118283c0"
+            url: "https://github.com/choicely/choicely-sdk-ios/releases/download/2.4.0/ChoicelyReactNativeEngine.xcframework.zip",
+            checksum: "4f77f7a302be95d8778446088e5fcce222195beb23355ab571d4e1318ebc0e01"
         ),
         .binaryTarget(
             name: "hermesvm",
-            url: "https://github.com/choicely/choicely-sdk-ios/releases/download/2.3.0/hermesvm.xcframework.zip",
-            checksum: "39221f5f12ad59221e8161921da40d8dc07cff217495b6130fd3257d9beaf246"
+            url: "https://github.com/choicely/choicely-sdk-ios/releases/download/2.4.0/hermesvm.xcframework.zip",
+            checksum: "65dd279116e842a525fb437aa4223b7c05c4b2339fc8194f63df1504c5469f7a"
         ),
         .binaryTarget(
             name: "rnllama",
-            url: "https://github.com/choicely/choicely-sdk-ios/releases/download/2.3.0/rnllama.xcframework.zip",
-            checksum: "1c724ee4ffdf9e9ec5b45eea3198c7f55d8609c6228de283600518615dccf57c"
+            url: "https://github.com/choicely/choicely-sdk-ios/releases/download/2.4.0/rnllama.xcframework.zip",
+            checksum: "7e43612f6af0c74b5b03b09160e6a7bbc44b8e0ac1d41671aa1a19356f3ed36c"
         ),
         .binaryTarget(
             name: "libavcodec",
-            url: "https://github.com/choicely/choicely-sdk-ios/releases/download/2.3.0/libavcodec.xcframework.zip",
-            checksum: "0d48dec7eb4338cba0dcfec175416ad628b28e04af608d8b164d52af5690443c"
+            url: "https://github.com/choicely/choicely-sdk-ios/releases/download/2.4.0/libavcodec.xcframework.zip",
+            checksum: "062c24912e3a2444f924c38f13b1e09e5797ef67f92aaaad74067e933b3fcd88"
         ),
         .binaryTarget(
             name: "libavformat",
-            url: "https://github.com/choicely/choicely-sdk-ios/releases/download/2.3.0/libavformat.xcframework.zip",
-            checksum: "3146e8236462e54b7ba1ae0bc6597ba5fde87019c1bb6979245edfa6b5074efe"
+            url: "https://github.com/choicely/choicely-sdk-ios/releases/download/2.4.0/libavformat.xcframework.zip",
+            checksum: "a83a48ed79b489e7a2f63cbfaff23f0b8f04ef4cd7d8acde2e8bb5d653e9e342"
         ),
         .binaryTarget(
             name: "libavutil",
-            url: "https://github.com/choicely/choicely-sdk-ios/releases/download/2.3.0/libavutil.xcframework.zip",
-            checksum: "4a117c7c26adc6c9ee919427dfaa2ad78f0940408f92f60b4b26365ecd1a4090"
+            url: "https://github.com/choicely/choicely-sdk-ios/releases/download/2.4.0/libavutil.xcframework.zip",
+            checksum: "0915bee1b823f194950bfb9d74af7d4af4a4db127823c307c95ca4e00b37f5ad"
         ),
         .binaryTarget(
             name: "libswresample",
-            url: "https://github.com/choicely/choicely-sdk-ios/releases/download/2.3.0/libswresample.xcframework.zip",
-            checksum: "f3029b54f1da39699720713855ae3a49ba76ac72b91c58900bf2c4d06039f3c8"
+            url: "https://github.com/choicely/choicely-sdk-ios/releases/download/2.4.0/libswresample.xcframework.zip",
+            checksum: "724a4242c77ecf3d764db31a54466e38ab9ceab48f7ed315f1d07c165924fb13"
         ),
         .binaryTarget(
             name: "ChoicelyReactNative",
-            url: "https://github.com/choicely/choicely-sdk-ios/releases/download/2.3.0/ChoicelyReactNative.xcframework.zip",
-            checksum: "55016047c0b15044c318d45035d30b9c673598a5f87b65a25b6b8193e0fcfbda"
+            url: "https://github.com/choicely/choicely-sdk-ios/releases/download/2.4.0/ChoicelyReactNative.xcframework.zip",
+            checksum: "61856e11e1b345939d57ddd10ae26836d5d0aa58ba591c005907fb96ca5d29de"
         )
     ]
 )

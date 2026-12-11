@@ -36,9 +36,8 @@ Plug the features of Choicely platform into your apps with Choicely SDK, see the
 
 ## Requirements
 
-- iOS **14.0+**  
-- Xcode **13+**  
-- Swift **5.5+**  
+- iOS **17.0+**  
+- Xcode **27+**  
 - Supports device architectures: `arm64`, simulator  
 
 ---
